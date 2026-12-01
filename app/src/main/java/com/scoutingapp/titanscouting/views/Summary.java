@@ -43,9 +43,11 @@ public class Summary extends AppCompatActivity {
 
         Button back = findViewById(R.id.back);
         back.setOnClickListener(v -> {
-            Intent i = new Intent(Summary.this, Endgame.class);
-            i.putExtra("matchNumber", match.getMatchNum());
-            matchViewModel.addMatchInformation(match);
+            Intent i = new Intent(Summary.this, Pregame.class);
+            i.putExtra(("matchNumber"),400);
+            Match m = new Match();
+            m.setMatchNum(400);
+            matchViewModel.addMatchInformation(m);
             startActivity(i);
             finish();
         });

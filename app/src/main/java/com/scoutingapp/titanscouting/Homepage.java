@@ -39,6 +39,7 @@ public class Homepage extends AppCompatActivity {
             Button backButton = findViewById(R.id.backButton);
             backButton.setOnClickListener(view -> {
                 // Return to the main layout
+
                 recreate();
             });
         });
